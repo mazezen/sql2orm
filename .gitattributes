@@ -1,11 +1,3 @@
-# 比如自动生成的 protobuf 文件或压缩后的 JS 文件
-# *.pb.go linguist-generated=true
-# *.min.js linguist-generated=true
-
-# 将所有 .myext 后缀的文件强制统计为 Go 语言
-# *.myext linguist-language=Go
-
-# 忽略特定后缀的文件（例如忽略所有 HTML 和 CSS 文件的统计）
+*.vue linguist-language=Go
 *.html linguist-vendored
 *.css linguist-vendored
-*.vue linguist-vendored
